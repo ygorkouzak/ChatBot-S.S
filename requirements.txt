@@ -1,0 +1,5 @@
+flask==3.1.0
+twilio==9.4.0
+python-dotenv==1.0.1
+supabase==2.15.0
+google-cloud-bigquery==3.27.0
